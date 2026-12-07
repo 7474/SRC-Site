@@ -12,8 +12,8 @@
   },
   "dependencies": {
     "aws4fetch": "1.0.20",
-    "hono": "4.13.19",
-    "jose": "6.2.18"
+    "hono": "4.13.23",
+    "jose": "6.2.19"
   },
   "devDependencies": {
     "@cloudflare/vitest-plugin": "1.8.5",
