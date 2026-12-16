@@ -83,7 +83,8 @@ if [ -n "${SRCVIEWER_DIR:-}" ]; then
   # このサイトの公開している zip（シナリオ・素材・パック）も一覧に出す（7474/SRC の docs/gui/dataviewer.md の「設定」）
   cat > dist/viewer/viewer.json <<'JSON'
 {
-  "archiveIndexes": ["/api/viewer/index.json"]
+  "archiveIndexes": ["/api/viewer/index.json"],
+  "studioUrl": "/studio/"
 }
 JSON
   # /viewer/ の下に置く。index.html を書き換えたので、Service Worker が確かめるハッシュも直す
